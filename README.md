@@ -106,9 +106,6 @@ Right now I'm focused on **AI agents**, full-stack apps and research-oriented so
 
 <img src="https://streak-stats.demolab.com?user=CeLesTiaL-cmd&hide_border=true&background=F4EFE5&ring=E50914&fire=E50914&currStreakNum=111111&sideNums=111111&currStreakLabel=2F4BA2&sideLabels=2F4BA2&dates=77736B" alt="Contribution streak">
 
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CeLesTiaL-cmd&bg_color=F4EFE5&color=2F4BA2&line=E50914&point=111111&area=true&area_color=E50914&hide_border=true&custom_title=Contribution+graph" width="100%" alt="Contribution activity graph">
 
 </div>
 
